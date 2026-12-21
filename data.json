@@ -1,0 +1,150 @@
+{
+  "brand": {
+    "name": "i Hara",
+    "tagline": "Jual Beli Akun Terpercaya & Amanah",
+    "adminWa": "6281234567890",
+    "logoUrl": "https://placehold.co/400x400/1e1b4b/c084fc?text=i+Hara",
+    "ogImage": "https://placehold.co/1200x630/1e1b4b/c084fc?text=i+Hara+JB",
+    "description": "Pusat jual beli akun game terpercaya, proses cepat, amanah, dan bergaransi. Cek stock terbaru, harga, payment, dan grup resmi i Hara."
+  },
+  "payments": [
+    {
+      "id": "dana",
+      "name": "DANA",
+      "number": "081234567890",
+      "holder": "i Hara Store",
+      "color": "from-blue-500 to-cyan-400",
+      "icon": "wallet"
+    },
+    {
+      "id": "gopay",
+      "name": "GoPay",
+      "number": "081234567890",
+      "holder": "i Hara Store",
+      "color": "from-emerald-500 to-teal-400",
+      "icon": "smartphone"
+    },
+    {
+      "id": "ovo",
+      "name": "OVO",
+      "number": "081234567890",
+      "holder": "i Hara Store",
+      "color": "from-purple-500 to-violet-400",
+      "icon": "credit-card"
+    },
+    {
+      "id": "seabank",
+      "name": "SeaBank",
+      "number": "901234567890",
+      "holder": "i Hara Store",
+      "color": "from-orange-500 to-amber-400",
+      "icon": "landmark"
+    }
+  ],
+  "groups": [
+    {
+      "id": "wa-1",
+      "name": "Grup WA Stock & Lelang #1",
+      "desc": "Update stock akun terbaru setiap hari & info lelang murah.",
+      "link": "https://chat.whatsapp.com/GANTI_LINK_GRUP_1",
+      "platform": "WhatsApp",
+      "members": "500+ Member"
+    },
+    {
+      "id": "wa-2",
+      "name": "Grup WA Rekber / MC i Hara",
+      "desc": "Grup transaksi aman menggunakan jasa Midman / Rekber resmi.",
+      "link": "https://chat.whatsapp.com/GANTI_LINK_GRUP_2",
+      "platform": "WhatsApp",
+      "members": "320+ Member"
+    },
+    {
+      "id": "tele-testi",
+      "name": "Channel Testimoni Resmi",
+      "desc": "Bukti transaksi sukses dan ulasan pembeli asli i Hara.",
+      "link": "https://t.me/GANTI_CHANNEL_TESTI",
+      "platform": "Telegram",
+      "members": "1.2K+ Subs"
+    }
+  ],
+  "stocks": [
+    {
+      "id": "IH-001",
+      "title": "Akun FF Old Sultan S2 + SG2 Ungu",
+      "game": "Free Fire",
+      "price": 350000,
+      "status": "Ready",
+      "badge": "Hot",
+      "image": "https://placehold.co/600x400/2e1065/e9d5ff?text=FF+Sultan+S2",
+      "specs": [
+        "Login: FB / Gmail (Full Akses / All Bind Bersih)",
+        "Vault: 450+ Set, Bundel Old Lengkap",
+        "Senjata: SG2 Ungu, AK Draco Max, MP40 Cobra Lv 6",
+        "Garansi: Anti HB Seumur Hidup"
+      ]
+    },
+    {
+      "id": "IH-002",
+      "title": "Akun Roblox Blox Fruits Max Lv + Kitsune",
+      "game": "Roblox",
+      "price": 185000,
+      "status": "Ready",
+      "badge": "Best Seller",
+      "image": "https://placehold.co/600x400/1e1b4b/fde047?text=Roblox+Blox+Fruits",
+      "specs": [
+        "Email: Polos / Belum Verif (Siap Ganti)",
+        "Fruit: Perm Kitsune + Leopard di Inventory",
+        "Level: 2550 (Max), Bounty 5.2M",
+        "Gamepass: 2x Money, 2x Mastery, Dark Blade"
+      ]
+    },
+    {
+      "id": "IH-003",
+      "title": "Akun MLBB Collector 5 + Legend Gusion",
+      "game": "Mobile Legends",
+      "price": 480000,
+      "status": "Ready",
+      "badge": "Sultan",
+      "image": "https://placehold.co/600x400/3b0764/c4b5fd?text=MLBB+Legend+Gusion",
+      "specs": [
+        "Login: Moonton Sepaket Gmail",
+        "Total Skin: 380+ Skin (5 Collector, 1 Legend)",
+        "Emblem: All Max Lv 60",
+        "Winrate: 62% All Season"
+      ]
+    },
+    {
+      "id": "IH-004",
+      "title": "Akun Car Parking Multiplayer Full Coins + 150 Car",
+      "game": "CPM",
+      "price": 45000,
+      "status": "Sold",
+      "badge": "Murah",
+      "image": "https://placehold.co/600x400/0f172a/a855f7?text=CPM+Full+Coins",
+      "specs": [
+        "Coins: 50.000+ Coin & 50M Money",
+        "Mobil: 150+ Mobil Tuning GG / W16",
+        "Akun: Email Fresh Buatan Sendiri",
+        "Proses: Instan 5 Menit"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Apakah beli akun di i Hara aman dan bergaransi?",
+      "a": "100% aman dan bergaransi. Setiap akun sudah melewati pengecekan penuh (unverified/all bind bersih) dan dilindungi garansi sesuai ketentuan."
+    },
+    {
+      "q": "Bagaimana cara order atau booking akun?",
+      "a": "Pilih akun di halaman Stock, klik Detail lalu tekan tombol Order via WhatsApp. Admin akan membalas secepatnya dengan format transaksi."
+    },
+    {
+      "q": "Apakah menerima jasa Rekber / Midman (MC)?",
+      "a": "Ya, kami melayani jasa Rekber/MC resmi untuk transaksi antar member agar terhindar dari penipuan. Masuk melalui menu Grup."
+    },
+    {
+      "q": "Metode pembayaran apa saja yang tersedia?",
+      "a": "Kami menerima DANA, GoPay, OVO, dan SeaBank. Semua nomor resmi hanya yang tertera di halaman Payment website ini."
+    }
+  ]
+}

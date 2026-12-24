@@ -69,36 +69,6 @@
   ],
   "stocks": [
     {
-      "id": "IH-001",
-      "title": "Akun FF Old Sultan S2 + SG2 Ungu",
-      "game": "Free Fire",
-      "price": 350000,
-      "status": "Ready",
-      "badge": "Hot",
-      "image": "https://placehold.co/600x400/2e1065/e9d5ff?text=FF+Sultan+S2",
-      "specs": [
-        "Login: FB / Gmail (Full Akses / All Bind Bersih)",
-        "Vault: 450+ Set, Bundel Old Lengkap",
-        "Senjata: SG2 Ungu, AK Draco Max, MP40 Cobra Lv 6",
-        "Garansi: Anti HB Seumur Hidup"
-      ]
-    },
-    {
-      "id": "IH-002",
-      "title": "Akun Roblox Blox Fruits Max Lv + Kitsune",
-      "game": "Roblox",
-      "price": 185000,
-      "status": "Ready",
-      "badge": "Best Seller",
-      "image": "https://placehold.co/600x400/1e1b4b/fde047?text=Roblox+Blox+Fruits",
-      "specs": [
-        "Email: Polos / Belum Verif (Siap Ganti)",
-        "Fruit: Perm Kitsune + Leopard di Inventory",
-        "Level: 2550 (Max), Bounty 5.2M",
-        "Gamepass: 2x Money, 2x Mastery, Dark Blade"
-      ]
-    },
-    {
       "id": "IH-003",
       "title": "Akun MLBB Collector 5 + Legend Gusion",
       "game": "Mobile Legends",

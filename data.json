@@ -11,7 +11,7 @@
     {
       "id": "dana",
       "name": "DANA",
-      "number": "081234567890",
+      "number": "083166844454",
       "holder": "i Hara Store",
       "color": "from-blue-500 to-cyan-400",
       "icon": "wallet"
@@ -69,33 +69,16 @@
   ],
   "stocks": [
     {
-      "id": "IH-003",
-      "title": "Akun MLBB Collector 5 + Legend Gusion",
-      "game": "Mobile Legends",
-      "price": 480000,
+      "id": "IH-001",
+      "title": "Akun Baru",
+      "game": "Free Fire",
+      "price": 100000,
       "status": "Ready",
-      "badge": "Sultan",
-      "image": "https://placehold.co/600x400/3b0764/c4b5fd?text=MLBB+Legend+Gusion",
+      "badge": "New",
+      "image": "https://placehold.co/600x400/2e1065/e9d5ff?text=New+Stock",
       "specs": [
-        "Login: Moonton Sepaket Gmail",
-        "Total Skin: 380+ Skin (5 Collector, 1 Legend)",
-        "Emblem: All Max Lv 60",
-        "Winrate: 62% All Season"
-      ]
-    },
-    {
-      "id": "IH-004",
-      "title": "Akun Car Parking Multiplayer Full Coins + 150 Car",
-      "game": "CPM",
-      "price": 45000,
-      "status": "Sold",
-      "badge": "Murah",
-      "image": "https://placehold.co/600x400/0f172a/a855f7?text=CPM+Full+Coins",
-      "specs": [
-        "Coins: 50.000+ Coin & 50M Money",
-        "Mobil: 150+ Mobil Tuning GG / W16",
-        "Akun: Email Fresh Buatan Sendiri",
-        "Proses: Instan 5 Menit"
+        "Login: Gmail",
+        "All Bind Bersih"
       ]
     }
   ],

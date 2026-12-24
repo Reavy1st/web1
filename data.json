@@ -67,21 +67,7 @@
       "members": "1.2K+ Subs"
     }
   ],
-  "stocks": [
-    {
-      "id": "IH-001",
-      "title": "Akun Baru",
-      "game": "Free Fire",
-      "price": 100000,
-      "status": "Ready",
-      "badge": "New",
-      "image": "https://placehold.co/600x400/2e1065/e9d5ff?text=New+Stock",
-      "specs": [
-        "Login: Gmail",
-        "All Bind Bersih"
-      ]
-    }
-  ],
+  "stocks": [],
   "faqs": [
     {
       "q": "Apakah beli akun di i Hara aman dan bergaransi?",
